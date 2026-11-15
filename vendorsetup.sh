@@ -27,10 +27,14 @@ export FOX_RECOVERY_VENDOR_PARTITION="/dev/block/mapper/vendor"
 
 # Cryptography & Partitions
 export OF_SUPPORT_OZIP_DECRYPTION=1
+export TW_SUPPORT_OZIP_DECRYPTION=true
 export TW_OZIP_DECRYPT_KEY="1c4c1ea3a12531ae491b21bb31613c11"
 export OF_FIX_DECRYPTION_ON_DATA_MEDIA=1
 export OF_ENABLE_LPTOOLS=1
 export OF_DEFAULT_KEYMASTER_VERSION=4.0
+export OF_DYNAMIC_FULL_SIZE=8476688384
+export OF_IGNORE_LOGICAL_MOUNT_ERRORS=1
+export OF_UNBIND_SDCARD_F2FS=1
 
 # Keep recovery settings on the device's separate custom partition so they can
 # persist when /data is encrypted or cannot be decrypted.
@@ -45,7 +49,6 @@ export FOX_MOVE_MAGISK_INSTALLER_TO_RAMDISK=1
 # Built-in Tools & Terminal
 export FOX_USE_BASH_SHELL=1
 export FOX_ASH_IS_BASH=1
-export FOX_USE_NANO_EDITOR=1
 export FOX_USE_TAR_BINARY=1
 export FOX_USE_XZ_UTILS=1
 export FOX_USE_LZ4_BINARY=1
@@ -56,9 +59,9 @@ export FOX_REPLACE_TOOLBOX_GETPROP=1
 export FOX_ENABLE_APP_MANAGER=1
 
 # OTA & Survival Engine
-export OF_FIX_OTA_UPDATE_MANUAL_FLASH_ERROR=1
-export OF_OTA_BACKUP_STOCK_BOOT_IMAGE=1
-export OF_SUPPORT_ALL_BLOCK_OTA_UPDATES=1
+# Disable MIUI-specific features & OTA routines (not applicable to Realme / AOSP)
+export OF_DISABLE_MIUI_SPECIFIC_FEATURES=1
+export OF_DISABLE_MIUI_OTA_BY_DEFAULT=1
 
 # Hardware & UI Features
 # Disable flashlight support because torch control is unreliable on this device.
@@ -66,6 +69,7 @@ export OF_FLASHLIGHT_ENABLE=0
 export OF_SCREEN_H=2400
 export OF_STATUS_H=140
 export OF_STATUS_INDENT_RIGHT=34
+export OF_CLOCK_POS=1
 export OF_USE_GREEN_LED=0
 export OF_QUICK_BACKUP_LIST="/boot;/dtbo;/data;"
 export OF_SKIP_MULTIUSER_FOLDERS_BACKUP=1
