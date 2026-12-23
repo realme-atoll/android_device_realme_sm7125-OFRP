@@ -19,6 +19,7 @@ export LC_ALL="C.UTF-8"
 
 # Device build settings
 export FOX_BUILD_DEVICE="sm7125"
+export OF_MAINTAINER="Nikhil Suryavanshi"
 export FOX_USE_TWRP_RECOVERY_IMAGE_BUILDER=1
 export OF_NO_TREBLE_COMPATIBILITY_CHECK=1
 export TARGET_DEVICE_ALT="sm7125,RMX2170,RMX2061,RMX3081,atoll"
