@@ -33,10 +33,6 @@ BOARD_ROOT_EXTRA_FOLDERS += custom
 TW_DEVICE_VERSION := sm7125_R12.0_A16
 TW_HAS_MTP := true
 
-# Dynamic partition tools
-TW_INCLUDE_LPTOOLS := true
-TW_INCLUDE_LPDUMP := true
-
 # Keep /data/data in backups (orangefox.mk forces OF_WORKAROUND_BACKUP_BUG := 1,
 # which adds /data/data to backup_exclusions for legacy 14.1 restore issues).
 override OF_WORKAROUND_BACKUP_BUG := 0
